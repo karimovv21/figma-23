@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="grid grid-cols-2">
+      <div class="bg-white h-screen grid place-content-center">
+        <div class="flex items-center justify-center">
+          <img src="./images/logo.svg" alt="">
+        </div>
+        <form class="w-[400px] flex flex-col gap-[25px] mt-[130px]">
+          <h1 class="font-[600] text-[28px]">Kirish</h1>
+
+          <div class="flex flex-col items-start gap-[5px]">
+            <label for="phone">Telefon raqam</label>
+            <input
+              required
+              class="border-[1px] border-[#E3E5E5] rounded-[8px] px-[12px] py-[8px] w-full placeholder:text-[14px] outline-none"
+              id="phone"
+              type="number"
+              placeholder="+998 _ _  _ _ _  _ _  _ _"
+            />
+          </div>
+          <div class="flex flex-col items-start gap-[5px]">
+            <label for="password">Parol</label>
+            <input
+              required
+              class="border-[1px] border-[#E3E5E5] rounded-[8px] px-[12px] py-[8px] w-full placeholder:text-[14px] outline-none"
+              id="password"
+              type="password"
+              placeholder="Password"
+            />
+          </div>
+          <button id="register_btn" class="px-[12px] py-[5px] text-white rounded-[8px] w-[400px] h-[40px] bg-[linear-gradient(90deg,#8F5331_0%,#D77F4E_50.97%,#8F5331_100%)]">
+            Kirish
+          </button>
+        </form>
+        <div class="flex items-center gap-[16px] mt-[24px]">
+          <span>
+            <svg width="170" height="1" viewBox="0 0 170 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H170" stroke="#E3E5E5" stroke-miterlimit="16"/>
+</svg>
+
+          </span>
+          <h2 class="text-[14px] font-[400]">Yoki</h2>
+          <span>
+            <svg width="170" height="1" viewBox="0 0 170 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H170" stroke="#E3E5E5" stroke-miterlimit="16"/>
+</svg>
+
+          </span>
+        </div>
+        <div>
+          <button id="register_btn" class="px-[12px] py-[5px] text-white rounded-[8px] w-[400px] h-[48px] mt-[28px] bg-[#1DA1F2] flex items-center gap-[8px] justify-center">
+            <span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_20010_1468" fill="white">
+<path d="M1.48512 12.056L6.54545 13.7746L18.5593 6.42996C18.7334 6.32345 18.9119 6.55997 18.7617 6.69823L9.6663 15.0701L9.32807 19.757C9.30231 20.1136 9.73181 20.3121 9.9867 20.0615L12.7872 17.3077L17.9066 21.1832C18.4585 21.6009 19.2575 21.3065 19.4064 20.6306L22.9711 4.44486C23.1744 3.52151 22.2697 2.74237 21.3867 3.08051L1.45937 10.7112C0.834254 10.9506 0.851281 11.8408 1.48512 12.056Z"/>
+</mask>
+<path d="M1.48512 12.056L6.54545 13.7746L18.5593 6.42996C18.7334 6.32345 18.9119 6.55997 18.7617 6.69823L9.6663 15.0701L9.32807 19.757C9.30231 20.1136 9.73181 20.3121 9.9867 20.0615L12.7872 17.3077L17.9066 21.1832C18.4585 21.6009 19.2575 21.3065 19.4064 20.6306L22.9711 4.44486C23.1744 3.52151 22.2697 2.74237 21.3867 3.08051L1.45937 10.7112C0.834254 10.9506 0.851281 11.8408 1.48512 12.056Z" fill="white"/>
+<path d="M1.48512 12.056L6.63045 -3.09406L6.6297 -3.09432L1.48512 12.056ZM6.54545 13.7746L1.40012 28.9247L8.49668 31.3349L14.8911 27.4257L6.54545 13.7746ZM18.5593 6.42996L26.9049 20.081L26.9081 20.079L18.5593 6.42996ZM18.7617 6.69823L29.5975 18.4705L29.5977 18.4703L18.7617 6.69823ZM9.6663 15.0701L-1.16949 3.29785L-5.83571 7.59288L-6.2922 13.9184L9.6663 15.0701ZM9.32807 19.757L25.2865 20.9098L25.2866 20.9087L9.32807 19.757ZM9.9867 20.0615L21.2043 31.4704L21.205 31.4698L9.9867 20.0615ZM12.7872 17.3077L22.4443 4.55071L11.4241 -3.79166L1.56889 5.89931L12.7872 17.3077ZM17.9066 21.1832L27.5646 8.42681L27.5637 8.42619L17.9066 21.1832ZM19.4064 20.6306L3.78082 17.1892L3.78075 17.1895L19.4064 20.6306ZM22.9711 4.44486L38.5966 7.88622L38.5967 7.88585L22.9711 4.44486ZM21.3867 3.08051L27.1084 18.0225L27.1088 18.0223L21.3867 3.08051ZM1.45937 10.7112L-4.2623 -4.23077L-4.26286 -4.23056L1.45937 10.7112ZM1.48512 12.056L-3.66021 27.2061L1.40012 28.9247L6.54545 13.7746L11.6908 -1.37546L6.63045 -3.09406L1.48512 12.056ZM6.54545 13.7746L14.8911 27.4257L26.9049 20.081L18.5593 6.42996L10.2137 -7.22108L-1.80014 0.123601L6.54545 13.7746ZM18.5593 6.42996L26.9081 20.079C10.5451 30.0879 -6.13183 7.86591 7.92567 -5.07382L18.7617 6.69823L29.5977 18.4703C43.9556 5.25404 26.9217 -17.441 10.2105 -7.21911L18.5593 6.42996ZM18.7617 6.69823L7.92587 -5.07401L-1.16949 3.29785L9.6663 15.0701L20.5021 26.8423L29.5975 18.4705L18.7617 6.69823ZM9.6663 15.0701L-6.2922 13.9184L-6.63043 18.6054L9.32807 19.757L25.2866 20.9087L25.6248 16.2217L9.6663 15.0701ZM9.32807 19.757L-6.63035 18.6043C-7.71904 33.6759 10.433 42.0611 21.2043 31.4704L9.9867 20.0615L-1.23095 8.6525C9.03059 -1.43696 26.3237 6.55127 25.2865 20.9098L9.32807 19.757ZM9.9867 20.0615L21.205 31.4698L24.0054 28.716L12.7872 17.3077L1.56889 5.89931L-1.23156 8.6531L9.9867 20.0615ZM12.7872 17.3077L3.13003 30.0646L8.2495 33.9401L17.9066 21.1832L27.5637 8.42619L22.4443 4.55071L12.7872 17.3077ZM17.9066 21.1832L8.24868 33.9395C18.105 41.4018 32.3739 36.1417 35.032 24.0716L19.4064 20.6306L3.78075 17.1895C6.14109 6.47127 18.8119 1.80009 27.5646 8.42681L17.9066 21.1832ZM19.4064 20.6306L35.0319 24.0719L38.5966 7.88622L22.9711 4.44486L7.34555 1.00351L3.78082 17.1892L19.4064 20.6306ZM22.9711 4.44486L38.5967 7.88585C41.5395 -5.47773 28.445 -16.7557 15.6646 -11.8613L21.3867 3.08051L27.1088 18.0223C16.0943 22.2404 4.80928 12.5208 7.34547 1.00387L22.9711 4.44486ZM21.3867 3.08051L15.665 -11.8615L-4.2623 -4.23077L1.45937 10.7112L7.18104 25.6532L27.1084 18.0225L21.3867 3.08051ZM1.45937 10.7112L-4.26286 -4.23056C-18.8718 1.36422 -18.4792 22.1741 -3.65947 27.2064L1.48512 12.056L6.6297 -3.09432C20.1818 1.50755 20.5403 20.537 7.1816 25.653L1.45937 10.7112Z" fill="white" mask="url(#path-1-inside-1_20010_1468)"/>
+</svg>
+
+            </span>
+            Telegram orqali kirish
+          </button>
+        </div>
+        <h3 class="text-[14px] font-[400] text-center mt-[150px]">Akkountingiz yo’qmi? <a class="text-[14px] font-[400] text-[#1677FF]" href="./figma-1.html">Ro’yxatdan o’tish</a></h3>
+      </div>
+      <div class="">
+        <img class="h-screen w-full object-cover" src="images/girl.svg" alt="" />
+      </div>
+    </div>
+  </body>
+  <script src="./app.js"></script>
+</html>
